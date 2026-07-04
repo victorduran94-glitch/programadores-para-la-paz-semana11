@@ -1,0 +1,52 @@
+Entidad: Reporte
+
+Campos principales:
+
+id 
+
+titulo (breve descripción del problema)
+
+descripcion (detalle completo de la incidencia)
+
+ubicacion (dirección o sector donde ocurre)
+
+fecha_hora (cuándo se registró)
+
+estado (recibido, en revisión, en proceso, resuelto)
+
+Propósito:
+Almacenar los reportes de incidencias que hacen los ciudadanos para llevar un registro ordenado y dar seguimiento a cada caso desde que se reporta hasta que se soluciona.
+
+Entidad: Usuario
+
+Campos principales:
+
+id 
+
+nombre_usuario (nombre con el que participa en la plataforma)
+
+correo (para contactos y notificaciones)
+
+rol (ciudadano, moderador, administrador)
+
+fecha_registro (cuándo se unió a la plataforma)
+
+Propósito:
+Identificar a las personas que participan en la plataforma, asignarles roles y permisos según su función, y tener un registro claro de quién realiza cada acción dentro del sistema.
+
+Entidad: Comentario
+
+Campos principales:
+
+id 
+
+reporte_id (relación con el reporte al que pertenece)
+
+usuario_id (quién escribió el comentario)
+
+contenido (texto del comentario)
+
+fecha_hora (cuándo se escribió)
+
+Propósito:
+Permitir que los ciudadanos y veedores agreguen observaciones, preguntas o actualizaciones sobre cada reporte, enriqueciendo el seguimiento comunitario y manteniendo un historial de la comunicación alrededor de cada caso.

@@ -1,0 +1,11 @@
+El login en una aplicación es el proceso que permite identificar a un usuario antes de darle acceso a ciertas funciones, asegurando que cada persona sea quien dice ser mediante credenciales como usuario y contraseña.
+
+Algunas rutas deben estar protegidas porque contienen información privada, reportes confidenciales o acciones administrativas que no deberían estar disponibles para cualquier persona.
+
+Proteger estas rutas evita que personas externas modifiquen o eliminen información, accedan a datos sensibles o realicen cambios sin control.
+
+Además, no se deben exponer públicamente contraseñas, documentos de identidad, teléfonos, direcciones, correos personales ni claves de acceso.
+
+La autenticación también permite asignar roles como ciudadano, moderador o administrador, para que cada usuario acceda solo a lo que necesita.
+
+En resumen, el login y la protección de rutas son fundamentales para mantener la plataforma segura y confiable.
